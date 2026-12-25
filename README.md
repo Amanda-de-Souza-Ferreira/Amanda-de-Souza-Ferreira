@@ -7,8 +7,6 @@ Repositório dedicado aos exercícios, laboratórios e projetos desenvolvidos ao
 
 Consolidar os fundamentos da Ciência da Computação, lógica de programação, estruturas de dados, algoritmos e desenvolvimento web como parte da minha formação em Engenharia da Computação e transição de carreira da Educação para a Tecnologia.
 
-📂 Estrutura do Repositório
-
 ## 📂 Estrutura do Repositório
 
 | Módulo / Pasta | Conteúdo e Tecnologias | Status |
