@@ -1,6 +1,6 @@
 ### Olá! Eu sou a Amanda de Souza Ferreira 👋
 
-🎓 Graduada em **Pedagogia** e estudante de **Engenharia da Computação** (2º semestre).  
+Graduada em **Pedagogia** e estudante de **Engenharia da Computação** (2º semestre).  
 💻 Em transição de carreira para a área de Tecnologia, construindo uma base sólida em lógica de programação, resolução de problemas e desenvolvimento de software.
 
 ---
