@@ -1,16 +1,22 @@
-## Hi there 👋
+### Olá! Eu sou a Amanda de Souza Ferreira 👋
 
-<!--
-**Amanda-de-Souza-Ferreira/Amanda-de-Souza-Ferreira** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Graduada em **Pedagogia** e estudante de **Engenharia da Computação** (2º semestre).  
+💻 Em transição de carreira para a área de Tecnologia, construindo uma base sólida em lógica de programação, resolução de problemas e desenvolvimento de software.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 O que estou estudando agora
+- **CC50 (Harvard / Fundação Estudar):** Lógica de programação, C, Python, SQL e Desenvolvimento Web.
+- **Engenharia da Computação:** Algoritmos, estrutura de dados e fundamentos de computação.
+- **Ferramentas:** Git, GitHub e VS Code.
+
+---
+
+### 🌱 Meu diferencial
+Minha formação em Pedagogia me trouxe comunicação clara, paciência para ensinar, organização e facilidade para trabalhar em equipe — habilidades que aplico na documentação de projetos, suporte técnico e aprendizado contínuo na área de TI.
+
+---
+
+### 📫 Onde me encontrar
+- 📍 **Localização:** São Paulo - SP - Brasil (Disponível para estágio remoto)
+- 💼 **LinkedIn:**
